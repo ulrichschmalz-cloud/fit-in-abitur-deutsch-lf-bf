@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Werkzeug: Zeitplaner – Fit in … Deutsch-Abitur</title>
+<link rel="stylesheet" href="style.css"><script>
+function plan(){const g=+document.getElementById('ges').value||315;const a=[['Aufgaben sichten und wählen',0.07],['Text/Material erschließen, Notizen',0.21],['Deutungshypothese/Position, Gliederung',0.10],['Schreiben',0.52],['Überarbeiten und Korrekturlesen',0.10]];
+let t=0,h='<table><tr><th>Phase</th><th>Minuten</th><th>bis Minute</th></tr>';a.forEach(([n,p])=>{const m=Math.round(g*p);t+=m;h+=`<tr><td>${n}</td><td>${m}</td><td>${t}</td></tr>`});document.getElementById('aus').innerHTML=h+'</table>'}
+document.addEventListener('DOMContentLoaded',plan)</script></head><body>
+<header><p><a href="index.html">⟵ Startseite</a> · Fit in … Deutsch-Abitur in Leistungs- und Basisfach</p><h1>Werkzeug: Zeitplaner</h1></header>
+<main><p>Planen Sie Ihre Prüfungs- oder Klausurzeit. Voreinstellung: 315 Minuten (schriftliches Abitur Leistungsfach, inkl. Auswahlzeit). Für Klausuren im Leistungsfach (4–5 Unterrichtsstunden) oder im Basisfach (3 Unterrichtsstunden) Minuten anpassen.</p><p>Gesamtzeit in Minuten: <input id='ges' type='number' value='315' oninput='plan()'></p><div id='aus'></div><p class='klein'>Richtwerte – entscheidend ist, dass Planung und Überarbeitung nicht wegfallen.</p></main>
+<footer>© Ulrich Schmalz, StD · Lehrgang „Fit in … Deutsch-Abitur in Leistungs- und Basisfach“ (Gymnasium Baden-Württemberg) · Stand: Dezember 2026</footer>
+</body></html>
